@@ -1,0 +1,13 @@
+#include<pic.h>
+#define XTAL_FREQ 20000000
+void main(){
+unsigned char count=0;
+TRISC=0x00;//set portc as output
+PORTC=0x00;//display the binary value of count on the 8leds
+while(1)
+{
+PORTC=count;
+delay_ms(500);
+count++;
+}
+}
